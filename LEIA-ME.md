@@ -45,3 +45,7 @@ Atualização v7: Impacto adicionado à nova categoria Arcade, com capa original
 Versão 8: biblioteca remodelada com carrossel de capas, setas de navegação e lista lateral de nomes. Tanto a capa quanto o nome abrem o jogo em outra aba. Busca, categorias e ordenação atualizam o carrossel e a lista. No celular, a lista é recolhível e as capas podem ser deslizadas com o dedo. Iron Front continua no destaque principal.
 
 Versão 9: Segundo Impacto, sequência de Impacto, incluído em Arcade e no destaque principal. Total: 16 jogos, sendo 2 Arcade. Carrossel, lista lateral, layout para celulares e PIX preservados.
+
+Versão 10: Impacto 3 em Arcade e no destaque principal, capa original com carro de corrida em derrapagem e faíscas. 17 jogos, 3 Arcade. Biblioteca com acabamento visual atualizado e artes inteiras nas capas.
+
+Versão 11: Grão Turismo removido. Todas as 16 capas receberam relevo especular, sombras e acabamento de vidro para profundidade. Biblioteca, carrossel e miniaturas com acabamento dimensional.

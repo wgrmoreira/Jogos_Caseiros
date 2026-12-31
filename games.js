@@ -1,5 +1,12 @@
 const games = [
   {
+    "name": "Impacto 3",
+    "category": "Arcade",
+    "url": "https://wgrmoreira.github.io/IMPACTO3/",
+    "cover": "assets/covers/16.svg",
+    "color": "#5ce1ef"
+  },
+  {
     "name": "Segundo Impacto",
     "category": "Arcade",
     "url": "https://wgrmoreira.github.io/segundoImpacto/",
@@ -75,13 +82,6 @@ const games = [
     "url": "https://wgrmoreira.github.io/Pilhas/",
     "cover": "assets/covers/4.svg",
     "color": "#ffbd58"
-  },
-  {
-    "name": "Grão Turismo",
-    "category": "Esporte",
-    "url": "https://wgrmoreira.github.io/graoturismo/",
-    "cover": "assets/covers/5.svg",
-    "color": "#ffd95e"
   },
   {
     "name": "Paredão",
