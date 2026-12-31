@@ -1,5 +1,12 @@
 const games = [
   {
+    "name": "Segundo Impacto",
+    "category": "Arcade",
+    "url": "https://wgrmoreira.github.io/segundoImpacto/",
+    "cover": "assets/covers/15.svg",
+    "color": "#ffb04f"
+  },
+  {
     "name": "Impacto",
     "category": "Arcade",
     "url": "https://wgrmoreira.github.io/Sem_Freio/",
